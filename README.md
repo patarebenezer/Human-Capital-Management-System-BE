@@ -1,4 +1,4 @@
-## srv-hc-exit-management
+## HC-Management-System BE
 
 [Documentation](https://docs.nestjs.com/)
 
