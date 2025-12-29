@@ -1,0 +1,37 @@
+services:
+  db:
+    image: postgres:17
+    container_name: ext_db_test
+    environment:
+      POSTGRES_USER: ${POSTGRES_USERNAME_TEST}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD_TEST}
+      POSTGRES_DB: ${POSTGRES_DATABASE_TEST}
+    volumes:
+      - postgres_data:/var/lib/postgresql-hcms/data
+    ports:
+      - '5436:5432'
+    networks:
+      - hcms-network
+    restart: unless-stopped
+
+  redis:
+    image: redis:latest
+    container_name: ext_redis_test
+    ports:
+      - '6379:6379'
+    networks:
+      - hcms-network
+    environment:
+      REDIS_HOST: ${REDIS_HOST}
+      REDIS_PORT: ${REDIS_PORT}
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+      REDIS_TTL: ${REDIS_TTL}
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    name: postgres_data
+
+networks:
+  hcms-network:
+    driver: bridge

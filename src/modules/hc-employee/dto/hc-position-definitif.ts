@@ -1,0 +1,30 @@
+export class HcEmployeePositionDefinitifDto {
+  position_code: string;
+  position_name: string;
+  job_grade_code: string;
+  job_grade_name: string;
+  job_code: string;
+  job_name: string;
+  corporate_band_code: string;
+  corporate_band_group: string[];
+  office_type: string;
+  sub_job_family_code: string;
+  sub_job_family_name: string;
+  tmt_start_date: string;
+  sk_document_number: string;
+  sk_document_date: string;
+  hardcompetency_template_code: string;
+  hardcompetency_template_name: string;
+  organization_code: string;
+  organization_name: string;
+  work_unit_code: string;
+  work_unit_name: string;
+  branch_code: string;
+  branch_name: string;
+  department_code: string;
+  department_name: string;
+  division_code: string;
+  division_name: string;
+  directorate_code: string;
+  directorate_name: string;
+}

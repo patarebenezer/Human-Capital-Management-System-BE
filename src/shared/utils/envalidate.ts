@@ -1,0 +1,42 @@
+import { cleanEnv, num, port, str } from 'envalid';
+
+export const envalidate = () => {
+  return cleanEnv(process.env, {
+    NODE_ENV: str({
+      choices: ['development', 'test', 'production', 'staging'],
+    }),
+    SERVICE_CODE: str(),
+    PORT: port(),
+    BASIC_AUTH_USERNAME: str(),
+    BASIC_AUTH_PASSWORD: str(),
+    RATE_LIMITER_TTL: num(),
+    RATE_LIMITER_LIMIT: num(),
+    FRONT_END_URL: str(),
+    POSTGRES_HOST: str(),
+    POSTGRES_PORT: port(),
+    POSTGRES_USERNAME: str(),
+    POSTGRES_PASSWORD: str(),
+    POSTGRES_DATABASE: str(),
+    POSTGRES_CONNECTION_LIMIT: num(),
+    REDIS_HOST: str(),
+    REDIS_PORT: port(),
+    REDIS_TTL: num(),
+    SMTP_HOST: str(),
+    SMTP_PORT: port(),
+    SMTP_USERNAME: str(),
+    SMTP_PASSWORD: str(),
+    HC_EMPLOYEE_BASE_URL: str(),
+    MINIO_MODULE: str(),
+    MINIO_URL: str(),
+    DEFAULT_MINIO_FILE_URL: str(),
+    BSRE_URL: str(),
+    BSRE_LINK_QR: str(),
+    LOCATION_URL: str(),
+    BASIC_AUTH_USERNAME_LOCATION: str(),
+    BASIC_AUTH_PASSWORD_LOCATION: str(),
+    HC_EMPLOYEE_BASIC_USERNAME: str(),
+    HC_EMPLOYEE_BASIC_PASSWORD: str(),
+    MINIO_BASIC_USERNAME: str(),
+    MINIO_BASIC_PASSWORD: str(),
+  });
+};

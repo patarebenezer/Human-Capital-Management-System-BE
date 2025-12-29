@@ -1,0 +1,31 @@
+{
+  "name": "srv-hc-exit-management",
+  "description": "exit-management",
+  "author": "RM",
+  "private": true,
+  "type": "module",
+  "appName": "srv-hc-exit-management",
+  "productName": "hcms",
+  "enableLogstash": "0",
+  "fortifyExcludePath":"",
+  "sonarExcludePath":"pipeline.json, Dockerfile",
+  "ocpConfigFile":"", 
+  "ocpCredential":"",
+  "chatNotifWebHookURL": "https://chat.googleapis.com/v1/spaces/AAAAK6E8e-c/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=BdmJ2UmWh__nNmQLyTgRw6dp0UFIc7RP9qKlH2iy_so%3D",
+  "nameSpaceProd":"support-hcms",
+  "nameSpaceDev":"ohc-hcms-dev",
+  "nameSpaceStg":"ohc-hcms-staging",
+  "appArtifact": 
+  {
+		"groupId": "hcms"
+		, "id": "srv-hc-exit-management"
+	}
+  ,"urlIqServer" : "http://10.251.38.27:8070"
+  ,"maxcritical" : "1"
+  ,"maxsevere" : "1"
+  ,"maxmoderate" : "1" 
+  ,"publicId" : "srv-hc-exit-management"
+  ,"iqScanPatterns":[
+    {"scanPattern": "package.json"}   
+  ]
+}
